@@ -1,1 +1,1 @@
-Welcome to the -AWSCertifiedDataAnalyticsCertPrep wiki!
+Welcome to the AWSCertifiedDataAnalyticsCertPrep wiki!
